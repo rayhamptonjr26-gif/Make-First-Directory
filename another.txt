@@ -1,0 +1,51 @@
+1. What does the man command do? Type in man rm. How do you scroll and get out?
+    
+    The man command is used to see the manual for a command you would like more information about. If you type man rm, 
+    a manual will pop out in terminal that tells you what the command rm does along with associating flags. You can scroll 
+    through the man page using the scroller on your mouse, or the up and down arrows on your keyboards D-(directional)pad. 
+    To get out of the man page, press q.
+
+2. Look at the man page for ls. What does the -l flag do? What does the -a flag do?
+
+    THe -l flag is used to give you more information on files creating a long listing format. The -a flag is used show all files, 
+    including hidden files in a directory. man ls defines -a as do not ignore entries starting with "."
+
+3. How do you jump between words in the terminal?
+
+    Press control on your keyboard, then use the left and right arrows on the D-pad to switch between words.
+
+4. How do you get to the end of a line in terminal?
+
+    Press control, then "e" to get to the end of a line.
+
+5. How do you move your cursor to the beginning in terminal?
+
+    Press control, then "a" to get to the beginning of a line.
+
+6. How do you delete a word (without pressing backspace multiple times) in terminal?
+
+    Press control, then "delete" to delete an entire word on a line.
+
+7. What is the difference between a terminal and shell?
+
+    The shell is the program manager that processes the commands and returns output in the terminal. The terminal is an application that
+    gives you a command line interface to work with the computer.
+
+8. What is an absolute path?
+
+    An absolute path navigates straight to a folder/file by using the full name of the path.
+
+9. What is an relative path?
+
+    A relative path is used when you navigate to through files/folders from the current working directory.
+
+10. What is a flag? Give three examples of flags you have used.
+
+    A flag uses the dash followed by a single letter to change or enhance the characteristics of a command. ls -l is a flag to list
+    more information on a file. ls -a is a flag to list all files in a directory. rm -rf is using two flags to delete a directory that has
+    content inside of the folder. 
+
+11. What do the r and f flags do with the rm command?
+
+    The -r flag removes directories and their content recursively. The -f flag force ignores nonexistent files and arguments, -rf forces
+    the deletion of folders with content.
